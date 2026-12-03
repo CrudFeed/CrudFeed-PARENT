@@ -15,7 +15,6 @@
         <module>CrudFeed-DATA</module>
         <module>CrudFeed-SERVER</module>
         <module>CrudFeed-CLI</module>
-        <module>CrudFeed-GUI</module>
         <module>CrudFeed-PROTOCOL</module>
         <module>CrudFeed-LOGIC</module>
     </modules>
